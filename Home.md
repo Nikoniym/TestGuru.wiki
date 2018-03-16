@@ -1,1 +1,1 @@
-![](https://drive.google.com/open?id=1s9czMESfDha7JX8A0SihbzdB1XskcD3U)![](https://drive.google.com/open?id=1s9czMESfDha7JX8A0SihbzdB1XskcD3U)
+![](/home/nik/Загрузки/dima_image/Untitled Diagram.png)
